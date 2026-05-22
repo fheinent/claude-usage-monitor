@@ -9,8 +9,6 @@ Claude Code writes detailed usage logs locally — token counts, models, session
 
 ![Claude Usage Dashboard](docs/screenshot.png)
 
-**Created by:** [The Product Compass Newsletter](https://www.productcompass.pm)
-
 ---
 
 ## What this tracks
@@ -40,14 +38,14 @@ No `pip install`, no virtual environment, no build step.
 
 ### Windows
 ```
-git clone https://github.com/phuryn/claude-usage
+git clone [https://github.com/phuryn/claude-usage](https://github.com/fheinent/claude-usage-monitor)
 cd claude-usage
 python cli.py dashboard
 ```
 
 ### macOS / Linux
 ```
-git clone https://github.com/phuryn/claude-usage
+git clone [https://github.com/phuryn/claude-usage](https://github.com/fheinent/claude-usage-monitor)
 cd claude-usage
 python3 cli.py dashboard
 ```
