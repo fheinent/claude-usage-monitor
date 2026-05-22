@@ -3,9 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![claude-code](https://img.shields.io/badge/claude--code-black?style=flat-square)](https://claude.ai/code)
 
-**Pro and Max subscribers get a progress bar. This gives you the full picture.**
+**See what your Claude Code usage would cost at API prices — useful to compare against your Pro/Max subscription.**
 
-Claude Code writes detailed usage logs locally — token counts, models, sessions, projects — regardless of your plan. This dashboard reads those logs and turns them into charts and cost estimates. Works on API, Pro, and Max plans.
+Claude Code writes detailed usage logs locally regardless of your plan: token counts, models, sessions, projects. This dashboard reads those logs and turns them into charts and **API-equivalent cost estimates**.
+
+> **What "cost" means here.** Costs are computed at Anthropic's public per-token API rates. If you're on Pro or Max, this is **not** what you actually pay (your bill is flat-rate). Treat it as: "what this usage would cost on the variable API plan". It's the right number to decide whether your subscription is worth it.
 
 ![Claude Usage Dashboard](docs/screenshot.png)
 
@@ -38,15 +40,15 @@ No `pip install`, no virtual environment, no build step.
 
 ### Windows
 ```
-git clone [https://github.com/phuryn/claude-usage](https://github.com/fheinent/claude-usage-monitor)
-cd claude-usage
+git clone https://github.com/fheinent/claude-usage-monitor.git
+cd claude-usage-monitor
 python cli.py dashboard
 ```
 
 ### macOS / Linux
 ```
-git clone [https://github.com/phuryn/claude-usage](https://github.com/fheinent/claude-usage-monitor)
-cd claude-usage
+git clone https://github.com/fheinent/claude-usage-monitor.git
+cd claude-usage-monitor
 python3 cli.py dashboard
 ```
 
